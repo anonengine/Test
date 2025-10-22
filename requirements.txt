@@ -1,0 +1,14 @@
+# Resume Keyword Optimizer
+# This project uses only Python standard library
+# No external dependencies required
+
+# Python 3.7+ is required
+# Standard library modules used:
+# - re (regular expressions)
+# - sys (system operations)
+# - collections (Counter for word frequency)
+# - typing (type hints)
+
+# Optional: For enhanced functionality, you can install these packages
+# nltk>=3.8  # For advanced NLP features
+# spacy>=3.0  # For better keyword extraction

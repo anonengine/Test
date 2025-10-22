@@ -1,0 +1,57 @@
+Senior Full-Stack Engineer - Cloud Platform Team
+
+We are seeking an experienced Full-Stack Engineer to join our Cloud Platform team.
+The ideal candidate will have strong expertise in React, Node.js, and AWS cloud services.
+
+RESPONSIBILITIES:
+- Design and implement scalable microservices architecture using Node.js and Python
+- Build responsive front-end applications using React, TypeScript, and modern JavaScript
+- Deploy and maintain infrastructure on AWS using Docker and Kubernetes
+- Collaborate with cross-functional teams including DevOps, QA, and Product Management
+- Implement CI/CD pipelines using Jenkins and GitHub Actions
+- Write comprehensive unit tests and integration tests
+- Optimize application performance and database queries
+- Participate in agile development process and sprint planning
+- Mentor junior engineers and conduct code reviews
+- Ensure security best practices and compliance requirements
+
+REQUIRED QUALIFICATIONS:
+- 5+ years of professional experience in full-stack development
+- Expert proficiency in React and modern JavaScript (ES6+)
+- Strong experience with Node.js and RESTful API development
+- Hands-on experience with AWS services (EC2, S3, Lambda, RDS)
+- Proficiency in TypeScript and object-oriented programming
+- Experience with Docker containerization and Kubernetes orchestration
+- Strong understanding of PostgreSQL or MySQL databases
+- Experience with CI/CD pipelines and automated testing
+- Excellent problem-solving skills and attention to detail
+- Strong communication skills and ability to work in agile teams
+
+PREFERRED QUALIFICATIONS:
+- Experience with GraphQL and Apollo
+- Knowledge of Redis caching and message queues
+- Familiarity with monitoring tools like DataDog or New Relic
+- AWS certifications (Solutions Architect, Developer)
+- Experience with event-driven architecture
+- Contributions to open-source projects
+- Experience mentoring and leading technical initiatives
+
+TECHNICAL STACK:
+- Frontend: React, TypeScript, Redux, Material-UI
+- Backend: Node.js, Express, Python, FastAPI
+- Database: PostgreSQL, Redis, DynamoDB
+- Cloud: AWS (EC2, S3, Lambda, RDS, CloudFormation)
+- DevOps: Docker, Kubernetes, Jenkins, GitHub Actions
+- Testing: Jest, Pytest, Selenium
+- Monitoring: DataDog, CloudWatch
+
+WHAT WE OFFER:
+- Competitive salary and equity package
+- Remote-friendly work environment
+- Professional development opportunities
+- Health, dental, and vision insurance
+- 401(k) matching
+- Flexible PTO policy
+
+We value diversity and are committed to creating an inclusive environment for all employees.
+We encourage applications from candidates of all backgrounds and experiences.
